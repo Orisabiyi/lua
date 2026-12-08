@@ -35,3 +35,5 @@ A local variable is specific to a file, while a global variable can be used inte
 Hello = "Hello World" -- global variable
 _G.Greeting = "How are you?" -- another means of declaring global variable
 
+
+print(type(Hello)) -- the type method is used to know or determine the type of a variable`~
